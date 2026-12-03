@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MENTORA — A tutor for every learner</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<nav><a class="logo" href="#home"><svg width="28" height="28" viewBox="0 0 28 28"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7957FF"/><stop offset="1" stop-color="#65D9FF"/></linearGradient></defs><rect width="28" height="28" rx="9" fill="url(#lg)"/><path d="M7 21V8l7 8 7-8v13" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>MENTORA</a>
+<a class="l" href="#home">Home</a><a class="l" href="#how">How It Works</a><a class="l" href="#features">Features</a><a class="l" href="#subjects">Subjects</a><a class="l" href="#about">About</a>
+<button class="btn g" onclick="openApp()">Sign In</button><button class="btn" onclick="openApp()">Get Started</button></nav>
+
+<section id="home" class="hero"><div><span class="pill">A tutor for every learner</span>
+<h1>Learning, Reimagined Around <span class="grad">YOU.</span></h1>
+<p class="mut" style="margin:18px 0 26px;font-size:18px;max-width:520px">Meet your personal AI tutor. Understand difficult concepts, learn in your own language, and progress at your own pace. Because everyone deserves a tutor.</p>
+<button class="btn lg" onclick="openApp()">Start Learning Free</button> <button class="btn g lg" onclick="location.hash='how'">Explore How It Works</button>
+<p class="sg mut" style="margin-top:18px;font-size:13px">Your Mind. Your Pace. Your Personal AI Tutor.</p></div>
+<div class="vis"><div class="orb" style="margin-top:110px"></div>
+<div class="card" style="top:10px;left:4%">E = mc² · F = ma</div>
+<div class="card" style="top:40px;right:0;animation-delay:-2s">💬 “I don't get Newton's 3rd law”</div>
+<div class="card" style="bottom:70px;left:0;animation-delay:-3s">🧠 Understanding 82%<div class="bar" style="margin-top:6px"><i style="width:82%"></i></div></div>
+<div class="card" style="bottom:20px;right:6%;animation-delay:-1s">⚛️ 🧪 📐 🧬 💻</div></div></section>
+
+<section class="dark"><div class="w"><h2>One Classroom. A Thousand Different Minds.</h2><p class="mut">Everyone gets stuck differently. Mentora adapts to each.</p>
+<div class="grid"><div class="card" style="background:#ffffff0d;border-color:#ffffff22"><div class="ico" style="background:#ff6b8133">😕</div><h3>The Confused Learner</h3><p class="mut" style="margin-top:8px">Finds the exact missing step and re-explains it with a new analogy until it clicks.</p></div>
+<div class="card" style="background:#ffffff0d;border-color:#ffffff22"><div class="ico" style="background:#65d9ff33">🔭</div><h3>The Curious Learner</h3><p class="mut" style="margin-top:8px">Follows questions deeper, with “why” chains, connections and real-world cases.</p></div>
+<div class="card" style="background:#ffffff0d;border-color:#ffffff22"><div class="ico" style="background:#7957ff44">🚀</div><h3>The Fast Learner</h3><p class="mut" style="margin-top:8px">Skips what is mastered and moves past the standard curriculum.</p></div></div></div></section>
+
+<section id="how"><div class="w"><h2>How Mentora Works</h2><p class="mut">Click a step.</p>
+<div class="steps" id="steps"></div><div class="card" id="stepbox" style="min-height:120px"></div></div></section>
+
+<section id="features" style="background:color-mix(in srgb,var(--lav) 18%,var(--bg))"><div class="w"><h2>Built to prove you learned</h2><div class="grid" id="feat"></div><div class="card" id="featbox" style="margin-top:18px"></div></div></section>
+
+<section class="dark" id="demo"><div class="w"><h2>Live AI Tutor Demo</h2><p class="mut">Try the buttons. This is a scripted <b>demo mode</b>, not a live model.</p>
+<div class="chat"><div class="msgs" id="dm"></div>
+<div class="chips"><button class="chip" onclick="demo('simple')">Explain More Simply</button><button class="chip" onclick="demo('ex')">Give Me an Example</button><button class="chip" onclick="demo('hi')">Explain in Hindi</button><button class="chip" onclick="demo('bn')">Explain in Bengali</button><button class="chip" onclick="demo('test')">Test My Understanding</button></div></div></div></section>
+
+<section id="subjects"><div class="w"><h2>Subject Explorer</h2><div class="grid" id="subs"></div><div class="card" id="subbox" style="margin-top:18px"></div></div></section>
+
+<section id="about" style="background:color-mix(in srgb,var(--lav) 18%,var(--bg))"><div class="w"><h2>Progress that means something</h2><p class="mut">Mastery, not minutes. Sample dashboard (illustrative data).</p>
+<div class="grid"><div class="card"><div class="sg mut">Understanding</div><svg viewBox="0 0 100 100" width="110"><circle cx="50" cy="50" r="40" fill="none" stroke="var(--bd)" stroke-width="10"/><circle id="ring" cx="50" cy="50" r="40" fill="none" stroke="var(--vio)" stroke-width="10" stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251" transform="rotate(-90 50 50)" style="transition:1.4s"/><text x="50" y="56" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">82%</text></svg></div>
+<div class="card"><div class="sg mut">Weekly activity</div><svg viewBox="0 0 140 70" width="100%"><g fill="var(--vio)"><rect x="5" y="40" width="14" height="30" rx="4"/><rect x="25" y="25" width="14" height="45" rx="4"/><rect x="45" y="35" width="14" height="35" rx="4"/><rect x="65" y="10" width="14" height="60" rx="4"/><rect x="85" y="30" width="14" height="40" rx="4"/><rect x="105" y="18" width="14" height="52" rx="4" fill="var(--cy)"/></g></svg><p class="mut" style="font-size:13px">🔥 6-day streak · 14 topics mastered</p></div>
+<div class="card"><div class="sg mut">Weak concepts</div><p style="margin-top:8px">Torque · Mole ratios · Recursion base cases</p></div></div></div></section>
+
+<section class="dark" style="text-align:center"><div class="w"><h2>Your Next Breakthrough Starts Here.</h2><p class="mut" style="margin-bottom:24px">Stop memorizing without understanding. Start learning with a tutor who adapts to you.</p><button class="btn lg" onclick="openApp()">Meet Your AI Tutor</button></div></section>
+
+<footer><a class="logo" href="#home">MENTORA</a><a href="#about">About</a><a href="#features">Features</a><a href="#subjects">Subjects</a><a href="#home">Contact</a><a href="#home">Privacy Policy</a><a href="#home">Terms of Service</a><span style="margin-left:auto">𝕏 · in · ▶</span></footer>
+
+<div class="app" id="app"><div class="in"><div style="display:flex;justify-content:space-between;align-items:center"><span class="logo">MENTORA</span><button class="btn g" onclick="closeApp()">✕ Close</button></div><div id="view"></div></div></div>
+
+<script src="script.js"></script></body></html>
